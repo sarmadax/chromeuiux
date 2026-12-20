@@ -1,0 +1,6 @@
+{
+  "name": "Mint Breeze (Trader Edition)",
+  "description": "A calm, light, oil-paint impasto glassmorphic New Tab Chrome Extension for traders featuring market sessions, watchlist, economic calendar, risk calculator, trade journal, and productivity tools.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

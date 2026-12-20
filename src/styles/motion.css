@@ -1,0 +1,118 @@
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes modalIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes drawerIn {
+  from {
+    opacity: 0;
+    transform: translateX(36px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes drawerInRtl {
+  from {
+    opacity: 0;
+    transform: translateX(-36px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes tickUp {
+  0% {
+    background-color: rgba(63, 174, 140, 0.22);
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+
+@keyframes tickDown {
+  0% {
+    background-color: rgba(217, 140, 140, 0.24);
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+
+@keyframes softGlow {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+.enter-stagger {
+  animation: fadeUp var(--dur-enter) var(--ease-out) both;
+}
+
+.tick-up {
+  animation: tickUp 650ms ease-out;
+  border-radius: 6px;
+}
+
+.tick-down {
+  animation: tickDown 650ms ease-out;
+  border-radius: 6px;
+}
+
+.celebration-aura {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  background: radial-gradient(
+    circle at 50% 24%,
+    rgba(63, 174, 140, 0.16),
+    transparent 58%
+  );
+  animation: softGlow 4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

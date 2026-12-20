@@ -1,0 +1,92 @@
+:root {
+  /* Core Mint Breeze palette */
+  --mint: #bfe8d6;
+  --mint-light: #e3f6ee;
+  --sage: #9db8a3;
+  --sage-deep: #5f7a68;
+  --offwhite: #f7f8f4;
+  --text: #1f2d27;
+  --text-muted: #4b6157;
+  --text-soft: #637a6f;
+  --accent: #3fae8c;
+  --accent-strong: #2d8d70;
+  --accent-soft: rgba(63, 174, 140, 0.14);
+
+  /* Semantic tokens */
+  --profit: #3fae8c;
+  --profit-text: #1f6b53;
+  --loss: #d98c8c;
+  --loss-text: #8c4848;
+  --neutral: #9db8a3;
+  --warning: #e3b76b;
+  --warning-text: #7a581c;
+  --warning-bg: rgba(227, 183, 107, 0.16);
+  --warning-border: rgba(227, 183, 107, 0.5);
+
+  /* Glassmorphism system */
+  --glass-bg: rgba(255, 255, 255, 0.42);
+  --glass-bg-elevated: rgba(255, 255, 255, 0.62);
+  --glass-bg-input: rgba(255, 255, 255, 0.56);
+  --glass-bg-hover: rgba(255, 255, 255, 0.56);
+  --glass-border: rgba(255, 255, 255, 0.62);
+  --glass-border-subtle: rgba(31, 45, 39, 0.09);
+  --glass-shadow: 0 10px 30px rgba(31, 45, 39, 0.1);
+  --glass-shadow-hover: 0 14px 36px rgba(31, 45, 39, 0.14);
+  --glass-blur: blur(18px) saturate(140%);
+  --radius-card: 20px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --radius-pill: 999px;
+
+  /* Typography */
+  --font-latin: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-arabic: 'IBM Plex Sans Arabic', 'Inter', sans-serif;
+  --font-sans: var(--font-latin);
+
+  /* Spacing & motion */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 160ms;
+  --dur-enter: 480ms;
+  --dur-bg: 600ms;
+
+  /* Dynamic background controls */
+  --bg-blur: 0px;
+  --bg-overlay: 0.24;
+  --parallax-x: 0px;
+  --parallax-y: 0px;
+}
+
+:root[data-accent='sage'] {
+  --accent: #5f7a68;
+  --accent-strong: #465f4e;
+  --accent-soft: rgba(95, 122, 104, 0.15);
+  --profit: #55856a;
+  --profit-text: #2e5940;
+}
+
+:root[data-accent='sky'] {
+  --accent: #4c8faf;
+  --accent-strong: #346f8c;
+  --accent-soft: rgba(76, 143, 175, 0.15);
+  --profit: #3e968d;
+  --profit-text: #21615a;
+}
+
+:root[data-accent='sand'] {
+  --accent: #a6865e;
+  --accent-strong: #846743;
+  --accent-soft: rgba(166, 134, 94, 0.16);
+  --profit: #4e9176;
+  --profit-text: #285d47;
+}
+
+:root[dir='rtl'] {
+  --font-sans: var(--font-arabic);
+}
